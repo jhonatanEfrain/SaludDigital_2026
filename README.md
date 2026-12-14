@@ -1,4 +1,5 @@
-# 🏥 Proyecto Big Data – Análisis de Pacientes, MongoDB y GitHub
+# 🏥 Proyecto Big Data – Análisis de Pacientes, MongoDB y GitHub (Jhonatan Efrain Valdivia Mosqueira)
+
 
 ## 📘 Descripción General
 
