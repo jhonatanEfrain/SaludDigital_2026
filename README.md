@@ -37,30 +37,6 @@ SaludDigital_2026/
 └── README.md
 ```
 
-## 🚀 Instalación y Ejecución
-
-1. Clonar el repositorio y entrar a la carpeta:
-
-```bash
-git clone URL_DEL_REPOSITORIO
-cd SaludDigital_2026
-```
-
-2. Crear y activar el entorno virtual (Git Bash en Windows):
-
-```bash
-python -m venv myenv
-source myenv/Scripts/activate
-pip install -r requirements.txt
-```
-
-3. Crear el archivo `.env` en la raíz:
-
-```bash
-MONGODB_URI=mongodb://localhost:27017
-```
-
-4. Iniciar MongoDB y ejecutar `main.ipynb` (opción 7 para el flujo completo).
 
 ## 🔍 Fases del Proyecto
 
@@ -95,10 +71,13 @@ MONGODB_URI=mongodb://localhost:27017
 
 ## ✅ Conclusiones
 
-- El servicio con más pacientes atendidos es **[SERVICIO]**, con **[CANTIDAD]** pacientes.
-- El distrito con mayor monto promedio es **[DISTRITO]**, con **S/ [MONTO]**.
-- La edad promedio de los pacientes es de **[EDAD]** años.
-- El proceso ETL permitió depurar duplicados, valores nulos e inconsistencias antes del análisis.
+- Se implementó un flujo completo de datos, desde la generación y limpieza hasta el almacenamiento, análisis y visualización de la información de pacientes.
+- El proceso ETL permitió tratar duplicados, valores nulos e inconsistencias, lo que mejora la calidad y confiabilidad de los datos para el análisis.
+- MongoDB permitió almacenar y consultar de forma flexible un gran volumen de registros.
+- Las visualizaciones facilitan identificar la demanda por servicio, el perfil de los pacientes por sexo y edad, y los montos promedio por distrito, como apoyo a la toma de decisiones.
+- El uso de Git y GitHub permitió controlar las versiones del proyecto y mantener un registro ordenado de cada avance.
+- La integración con Jenkins permite automatizar la ejecución del flujo y detectar fallos de forma temprana.
+- Como los datos son simulados, los resultados demuestran el funcionamiento del prototipo, pero no representan la realidad del centro médico.
 
 ## 👨‍🏫 Autor
 
