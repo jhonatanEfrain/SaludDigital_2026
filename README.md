@@ -32,7 +32,6 @@ SaludDigital_2026/
 │   ├── 5_Loading_MongoDB.ipynb
 │   └── 6_Reportes.ipynb
 ├── main.ipynb                 # orquestador del flujo
-├── Jenkinsfile
 ├── requirements.txt
 └── README.md
 ```
